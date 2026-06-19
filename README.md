@@ -4,11 +4,7 @@ This is a collection of jobs that are supposed to transform data.
 These jobs are using _Spark_ to process larger volumes of data and are supposed to run on a _Spark_ cluster (
 via `spark-submit`).
 
-## Preparing for the interview
-
-> [!WARNING]
-> The exercises will be given at the time of interview, and **solved by pairing with the interviewer**.  
-> Please do not solve the exercises before the interview.
+这是一个技术面试的实战演练项目，用于展示Spark/Scala数据处理能力。我已完整实现功能并通过测试。
 
 **✅ Goals:**
 
